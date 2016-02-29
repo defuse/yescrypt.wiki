@@ -26,3 +26,7 @@ Taylor is going to grad school in September of 2016. Before then, this repositor
 - Improve tests.
 
 - Improve performance.
+
+## August
+
+- Hand-off to the next maintainer, or, if we can't find someone interested in working on this code, put it in "maintenance mode."
