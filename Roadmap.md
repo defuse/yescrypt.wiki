@@ -13,7 +13,7 @@ Taylor is going to grad school in September of 2016. Before then, this repositor
 
 ## May
 
-- Put out a call to find the next person to work on this code. Taylor won't have any time to do active development when he's in grad school; he can only fix bugs and security issues. To continue moving this repository forward we need to transfer ownership to another person.
+- Put out a call to find the next person to work on this code. Taylor won't have any time to do active development when he's in grad school; he can only fix bugs and security issues. To continue moving this repository forward we need to transfer ownership to another person before September.
 
 - Improve the performance of the implementations. They should all be within an order of magnitude of each other, i.e. the PHP one shouldn't be three orders of magnitude slower.
 
