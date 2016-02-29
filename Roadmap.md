@@ -5,7 +5,7 @@ Taylor is going to grad school in September of 2016. Before then, this repositor
 
 - Improve yescrypt implementer's guide. I need to do this because, even after writing all of this code, I still don't understand yescrypt very well. I can't fit all of it in my head at once.
 
-- Get the current tests running using Vagrant. Testing is important, and the current Travis-CI setup is not providing enough coverage. It's worth the upfront investment to have reliable testing.
+- Get the current tests running using Vagrant. Testing is important for ensuring correctness (and catching potential errors in Solar's implementation), and the current Travis-CI setup is not doing what we want. It's worth the upfront investment to have good testing.
 
 ## April
 
