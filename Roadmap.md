@@ -3,7 +3,7 @@ Taylor is going to grad school in September of 2016. Before then, this repositor
 
 ## March
 
-- Improve yescrypt implementer's guide. I need to do this because, even after writing all of this code, I still don't understand yescrypt very well. I can't fit all of it in my head at once.
+- Improve yescrypt implementer's guide. I need to do this because, even after writing all of this code, I still don't understand yescrypt very well. I can't fit all of it in my head at once. I think I might rewrite the current one, taking a different approach: describe the algorithm mathematically (so that the developer can get and understanding of it in their head) and then provide implementation "tips" wherever it's not completely obvious how to do something efficiently.
 
 - Get the current tests running using Vagrant. Testing is important for ensuring correctness (and catching potential errors in Solar's implementation), and the current Travis-CI setup is not doing what we want. It's worth the upfront investment to have good testing.
 
