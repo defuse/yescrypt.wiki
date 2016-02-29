@@ -9,7 +9,7 @@ Taylor is going to grad school in September of 2016. Before then, this repositor
 
 ## April
 
-- Incorporate the new version of yescrypt that Solar Designer emailed me, with the flags and things.
+- Incorporate the new version of yescrypt that Solar Designer emailed me, with the flags and all of that.
 
 ## May
 
